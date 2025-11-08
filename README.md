@@ -50,4 +50,5 @@ This project helps you build a strong foundation in **ASP.NET**, **C#**, and **S
 
 1. **Clone the Repository**
    ```bash
-   git clone https://github.com/yourusername/EmployeeLogCRUD.git
+   git clone https://github.com/DeepikaThirugnanam/SIMPLE-EMPLOYEE-LOG-DETAILS
+   
